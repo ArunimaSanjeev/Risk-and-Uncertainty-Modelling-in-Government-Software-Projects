@@ -1,0 +1,2 @@
+# Risk-and-Uncertainty-Modelling-in-Government-Software-Projects
+This project models risk and uncertainty in government software systems using Monte Carlo Simulation and FMEA. It identifies critical risks, quantifies uncertainty, and enhances decision-making to prevent delays, cost overruns, and build citizen trust in digital initiatives. Overall, it encourages policymakers to adopt systematic risk evaluation.
